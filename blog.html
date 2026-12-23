@@ -1,0 +1,7 @@
+---
+layout: page
+title: Blog
+permalink: /blog/
+description: News, stories and resources from the Southwest Michigan Amputee Resource Group.
+---
+{% for p in site.posts %}{% include postcard.html post=p h="h2" %}{% endfor %}

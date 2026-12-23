@@ -1,0 +1,9 @@
+---
+layout: page
+title: Meet the SMARG Board
+permalink: /board/
+description: Meet the volunteer board of the Southwest Michigan Amputee Resource Group.
+---
+<p>Our board of local advocates and amputees who are passionate about amputees living the fullest life possible.</p>
+{% for b in site.data.board %}<section class="member">{% include photo.html file=b.image alt=b.name %}<div><h2>{{ b.name }}</h2><p class="meta">{{ b.role }}</p>{% for t in b.bio %}<p>{{ t }}</p>{% endfor %}</div></section>
+{% endfor %}

@@ -1,0 +1,23 @@
+- name: Denise Garten
+  role: President and Co-Founder
+  image: denise-garten.jpg
+  bio:
+    - Denise is an eight-year survivor of a traumatic accident. With a left leg above the knee amputation, she continued on and adjusted to a new normal. Three years later she co-founded Southwest Michigan Amputee Resource Group.
+    - Along with running this non-profit, Denise is a mother to a very warm hearted son and has a 35 year career in Financial Advising.
+- name: Josh Fisher
+  role: Co-Founder
+  image: josh-fisher.jpg
+  bio:
+    - Josh is one of our resident "normies". Along with co-founding SMARG, he is a physical therapist working to restore people to their best physical state. He lives in Kalamazoo with his family.
+- name: Julie Allen
+  role: Treasurer
+  image: julie-allen.jpg
+  bio: [Bio coming soon.]
+- name: Amber Smith
+  role: Board Member
+  image: amber-smith.jpg
+  bio: [Bio coming soon.]
+- name: Mike Huber
+  role: Board Member
+  image: mike-huber.jpg
+  bio: [Bio coming soon.]

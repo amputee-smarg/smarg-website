@@ -1,0 +1,4 @@
+{%- assign want = "/assets/img/" | append: include.file -%}
+{%- assign hit = site.static_files | where: "path", want | first -%}
+{%- if hit -%}<img src="{{ want | relative_url }}" alt="{{ include.alt | escape }}"{% if include.eager %}{% else %} loading="lazy"{% endif %}>
+{%- else -%}<div class="photo-missing" aria-hidden="true">Photo to come</div>{%- endif -%}

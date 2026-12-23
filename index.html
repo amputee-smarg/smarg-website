@@ -1,0 +1,20 @@
+---
+redirect_from: [/groups/, /book-online/]
+---
+<section class="hero"><div class="wrap">
+  <div><h1>Live well with limb loss</h1>
+  <p>Southwest Michigan Amputee Resource Group supports the amputee and limb difference community through education, communication, advocacy and friendship.</p>
+  <p class="btns"><a class="btn" href="{{ '/events/' | relative_url }}">Come to a meeting</a> <a class="btn alt" href="{{ site.facebook_url }}">Join us on Facebook</a></p></div>
+  {% include photo.html file="hero.jpg" alt="Looking down at a prosthetic leg and sneaker stretched out among orange and yellow marigolds." eager=true %}
+</div></section>
+<section class="wrap"><h2>Events Calendar</h2>
+{% include events.html %}</section>
+<section class="cream"><div class="wrap"><h2>Latest news</h2>
+{% include postcard.html post=site.posts.first %}
+<p><a href="{{ '/blog/' | relative_url }}">See all posts</a></p></div></section>
+<section class="wrap"><h2>Our Story</h2>
+<div class="cards">
+  <div class="card">{% include photo.html file="meeting.jpg" alt="" %}<h3>Monthly meetings</h3><p>Monthly Community Meetings are a place for new and veteran amputees to connect and share their experiences as well as learn from guest speakers.</p><p><a href="{{ '/events/' | relative_url }}">Check our Events Calendar</a></p></div>
+  <div class="card">{% include photo.html file="awareness.jpg" alt="" %}<h3>Awareness</h3><p>Awareness includes taking time to educate and present to classrooms and community groups about amputees and their experience.</p><p><a href="mailto:{{ site.email }}?subject=Let%27s%20talk%20about%20a%20visit">Want to host a visit?</a></p></div>
+  <div class="card">{% include photo.html file="board.jpg" alt="" %}<h3>Our board</h3><p>Our board includes amputees, amputee advocates, and local amputee care providers.</p><p><a href="{{ '/board/' | relative_url }}">Meet our Board</a></p></div>
+</div></section>

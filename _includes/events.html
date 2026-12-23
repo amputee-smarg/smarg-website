@@ -1,0 +1,20 @@
+<ul class="events">
+{%- for e in site.data.events %}
+{%- assign day = e.start | date: "%A, %B %-d, %Y" %}
+{%- assign q = e.title | append: ", " | append: day %}
+<li data-end="{{ e.end | date: '%s' }}">
+  <div class="datebox" aria-hidden="true"><span>{{ e.start | date: "%b" }}</span><strong>{{ e.start | date: "%-d" }}</strong></div>
+  <div class="event-text">
+    <{{ include.h | default: "h3" }}>{{ e.title }}</{{ include.h | default: "h3" }}>
+    <p><time datetime="{{ e.start | date_to_xmlschema }}">{{ day }}, {{ e.start | date: "%-I:%M" }} to {{ e.end | date: "%-I:%M %p" }}</time></p>
+    <p>{{ e.place }}, <a href="https://www.google.com/maps/search/?api=1&amp;query={{ e.place | append: ', ' | append: e.address | url_encode }}">{{ e.address }}</a></p>
+    <p><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text={{ e.title | url_encode }}&amp;dates={{ e.start | date: '%Y%m%dT%H%M%S' }}/{{ e.end | date: '%Y%m%dT%H%M%S' }}&amp;ctz=America/Detroit&amp;location={{ e.place | append: ', ' | append: e.address | url_encode }}">Add to Google Calendar<span class="sr">: {{ day }}</span></a></p>
+  </div>
+  <a class="btn" href="{% if site.rsvp_form_url != '' %}{{ site.rsvp_form_url }}{% else %}mailto:{{ site.email }}?subject={{ 'RSVP: ' | append: q | uri_escape }}{% endif %}">RSVP Here<span class="sr"> for {{ day }}</span></a>
+</li>
+{%- endfor %}
+</ul>
+<p class="no-events" hidden>No meetings are posted right now. Email <a href="mailto:{{ site.email }}">{{ site.email }}</a> to ask what is coming up.</p>
+<script>
+(function(){var now=Date.now()/1000,left=0;document.querySelectorAll('.events li').forEach(function(l){if(+l.dataset.end<now)l.remove();else left++});if(!left)document.querySelector('.no-events').hidden=false})();
+</script>

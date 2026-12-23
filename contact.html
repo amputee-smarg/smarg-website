@@ -1,0 +1,12 @@
+---
+layout: page
+title: Contact SMARG
+permalink: /contact/
+description: Join the SMARG email contact list or get in touch with the Southwest Michigan Amputee Resource Group.
+---
+<p>New to limb loss, supporting someone who is, or just looking for people who understand? We would like to hear from you.</p>
+<h2>Join our email contact list</h2>
+<p>Tell us your name, your email, and what brings you to SMARG. A phone number is optional.</p>
+<p><a class="btn" href="{% if site.contact_form_url != '' %}{{ site.contact_form_url }}{% else %}mailto:{{ site.email }}?subject=Please%20add%20me%20to%20the%20SMARG%20email%20list{% endif %}">Join the contact list</a></p>
+<h2>Other ways to reach us</h2>
+<ul><li>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></li><li><a href="{{ site.facebook_url }}">SMARG Facebook group</a></li><li><a href="{{ '/events/' | relative_url }}">Come to a monthly meeting</a></li></ul>
